@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Listings – HouseLink Kenya</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html" aria-label="HouseLink Kenya home">
+                        <img src="images/HOUSELink-bg.png" alt="HouseLink Kenya logo">
+                        <span class="logo-text">HouseLink <span>Kenya</span></span>
+                    </a>
+                </div>
+                <div class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="listings.html" class="active">Browse Listings</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="landlord-portal.html" class="btn btn-outline">Post a Vacancy</a></li>
+                        <li><a href="login.html" class="btn btn-primary">Login / Sign Up</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="hero" style="background-image: url('images/hero-bg.svg');">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Browse Verified Houses Across Kenya</h1>
+                <p>Find bedsitters, single rooms, and apartments near campuses or workplaces.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="filters" aria-label="Search and filters">
+        <div class="container">
+            <form class="filter-form" action="listings.html" method="get">
+                <div class="search-box" role="group" aria-label="Search controls">
+                    <input type="text" name="location" placeholder="Enter location, campus or town..." aria-label="Location">
+                    <select name="house-type" aria-label="House type">
+                        <option value="">House Type</option>
+                        <option value="bedsitter">Bedsitter</option>
+                        <option value="single-room">Single Room</option>
+                        <option value="1-bedroom">1 Bedroom</option>
+                        <option value="2-bedroom">2 Bedroom</option>
+                        <option value="3-bedroom">3 Bedroom</option>
+                    </select>
+                    <select name="price-range" aria-label="Price range">
+                        <option value="">Price Range</option>
+                        <option value="0-5000">Ksh 0 - 5,000</option>
+                        <option value="5000-10000">Ksh 5,000 - 10,000</option>
+                        <option value="10000-20000">Ksh 10,000 - 20,000</option>
+                        <option value="20000-30000">Ksh 20,000 - 30,000</option>
+                        <option value="30000+">Ksh 30,000+</option>
+                    </select>
+                    <button type="submit" class="btn btn-primary">Search</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Listings Grid -->
+    <section class="featured-listings" aria-label="Available listings">
+        <div class="container">
+            <div class="section-header">
+                <h2>Available Listings</h2>
+                <p>All listings are reviewed and carry a verification badge where applicable.</p>
+            </div>
+            <div class="listings-grid">
+                <!-- Card 1 -->
+                <div class="listing-card">
+                    <div class="listing-badge verified">Verified</div>
+                    <div class="listing-img" style="background:#f3f5f9;">
+                        <img src="https://i.pinimg.com/736x/ef/2d/4c/ef2d4c84b3c337aebe8e0652d8cb5175.jpg" alt="Modern bedsitter near KU" loading="lazy" decoding="async">
+                    </div>
+                    <div class="listing-card" data-location="kahawa wendani" data-type="bedsitter" data-price-range="0-10000">
+                        <h3>Modern Bedsitter</h3>
+                        <div class="listing-price">Ksh 8,500/month</div>
+                        <div class="listing-location"><i class="fas fa-map-marker-alt"></i> Kahawa Wendani, Near KU</div>
+                        <div class="listing-features">
+                            <span><i class="fas fa-bolt"></i> Electricity</span>
+                            <span><i class="fas fa-water"></i> Water</span>
+                            <span><i class="fas fa-wifi"></i> WiFi</span>
+                        </div>
+                        <div class="listing-buttons">
+                            <a href="#" class="btn btn-sm btn-outline">View Details</a>
+                            <a href="#" class="btn btn-sm btn-primary">Contact Caretaker</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="listing-card" data-location="westlands" data-type="1-bedroom" data-price-range="20000-30000">
+                    <div class="listing-badge verified">Verified</div>
+                    <div class="listing-img" style="background:#f3f5f9;">
+                        <img src="https://i.pinimg.com/1200x/ae/f1/5b/aef15b0f958d6c4480f0bc2d493496f7.jpg" alt="Spacious 1 Bedroom in Westlands" loading="lazy" decoding="async">
+                    </div>
+                    <div class="listing-content">
+                        <h3>Spacious 1 Bedroom</h3>
+                        <div class="listing-price">Ksh 25,000/month</div>
+                        <div class="listing-location"><i class="fas fa-map-marker-alt"></i> Westlands, Nairobi</div>
+                        <div class="listing-features">
+                            <span><i class="fas fa-bolt"></i> Electricity</span>
+                            <span><i class="fas fa-water"></i> Water</span>
+                            <span><i class="fas fa-wifi"></i> WiFi</span>
+                            <span><i class="fas fa-car"></i> Parking</span>
+                        </div>
+                        <div class="listing-buttons">
+                            <a href="#" class="btn btn-sm btn-outline">View Details</a>
+                            <a href="#" class="btn btn-sm btn-primary">Contact Caretaker</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="listing-card" data-location="umoja" data-type="single-room" data-price-range="5000-10000">
+                    <div class="listing-badge verified">Verified</div>
+                    <div class="listing-img" style="background:#f3f5f9;">
+                        <img src="https://i.pinimg.com/1200x/5c/08/d4/5c08d4696c8129519a33ec40f92e492b.jpg" alt="Affordable single room in Umoja" loading="lazy" decoding="async">
+                    </div>
+                    <div class="listing-content">
+                        <h3>Affordable Single Room</h3>
+                        <div class="listing-price">Ksh 5,500/month</div>
+                        <div class="listing-location"><i class="fas fa-map-marker-alt"></i> Umoja, Nairobi</div>
+                        <div class="listing-features">
+                            <span><i class="fas fa-bolt"></i> Electricity</span>
+                            <span><i class="fas fa-water"></i> Water</span>
+                            <span><i class="fas fa-shower"></i> Shared Bathroom</span>
+                        </div>
+                        <div class="listing-buttons">
+                            <a href="#" class="btn btn-sm btn-outline">View Details</a>
+                            <a href="#" class="btn btn-sm btn-primary">Contact Caretaker</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="listing-card" data-location="south b" data-type="2-bedroom" data-price-range="30000+">
+                    <div class="listing-badge verified">Verified</div>
+                    <div class="listing-img" style="background:#f3f5f9;">
+                        <img src="https://i.pinimg.com/1200x/ba/fd/4d/bafd4d2d168db57650c0f07ab0d9a771.jpg" alt="2 Bedroom apartment near CBD" loading="lazy" decoding="async">
+                    </div>
+                    <div class="listing-content">
+                        <h3>2 Bedroom Apartment</h3>
+                        <div class="listing-price">Ksh 38,000/month</div>
+                        <div class="listing-location"><i class="fas fa-map-marker-alt"></i> South B, Nairobi</div>
+                        <div class="listing-features">
+                            <span><i class="fas fa-elevator"></i> Elevator</span>
+                            <span><i class="fas fa-car"></i> Parking</span>
+                            <span><i class="fas fa-shield-alt"></i> Security</span>
+                        </div>
+                        <div class="listing-buttons">
+                            <a href="#" class="btn btn-sm btn-outline">View Details</a>
+                            <a href="#" class="btn btn-sm btn-primary">Contact Caretaker</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagination -->
+            <div style="display:flex; justify-content:center; gap:8px; margin-top:24px;">
+                <a class="btn btn-outline btn-sm" href="#">Prev</a>
+                <a class="btn btn-primary btn-sm" href="#">1</a>
+                <a class="btn btn-outline btn-sm" href="#">2</a>
+                <a class="btn btn-outline btn-sm" href="#">3</a>
+                <a class="btn btn-outline btn-sm" href="#">Next</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>HouseLink<span>Kenya</span></h2>
+                    <p>Making house hunting simple, transparent, and scam-free for all Kenyans.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-links-column">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="listings.html">Browse Listings</a></li>
+                            <li><a href="how-it-works.html">How It Works</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-column">
+                        <h3>For Landlords</h3>
+                        <ul>
+                            <li><a href="landlord-portal.html">Post a Vacancy</a></li>
+                            <li><a href="#">Manage Listings</a></li>
+                            <li><a href="#">Landlord Guide</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-column">
+                        <h3>For Tenants</h3>
+                        <ul>
+                            <li><a href="listings.html">Find a House</a></li>
+                            <li><a href="#">Saved Listings</a></li>
+                            <li><a href="#">Tenant Guide</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-column">
+                        <h3>Connect With Us</h3>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                        <p>Email: info@houselinkkenya.co.ke</p>
+                        <p>Phone: +254 700 123 456</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-links">
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+                <p>&copy; 2025 HouseLink Kenya - All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Structured Data: ItemList for listings -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "HouseLink Kenya Listings",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "url": "listings.html#bedsitter-ku"},
+        {"@type": "ListItem", "position": 2, "url": "listings.html#one-bed-westlands"},
+        {"@type": "ListItem", "position": 3, "url": "listings.html#single-umoja"},
+        {"@type": "ListItem", "position": 4, "url": "listings.html#two-bed-southb"}
+      ]
+    }
+    </script>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

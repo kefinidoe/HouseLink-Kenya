@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landlord Portal - HouseLink Kenya</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <style>
+        /* Add this to your css/styles.css file under the File Upload Styles section */
+.preview-item {
+    width: 80px;
+    height: 80px;
+    overflow: hidden; /* Ensure image fits neatly */
+    border-radius: 4px;
+}
+    </style>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html" aria-label="HouseLink Kenya home">
+                        <img src="images/HOUSELink-bg.png" alt="HouseLink Kenya logo">
+                        <span class="logo-text">HouseLink <span>Kenya</span></span>
+                    </a>
+                </div>
+                <div class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="listings.html">Browse Listings</a></li>
+                        <li><a href="landlord-portal.html" class="active">Post a Vacancy</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="login.html" class="btn btn-outline">Login</a></li>
+                        <li><a href="signup.html" class="btn btn-primary">Sign Up</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Landlord Portal Main Content -->
+    <main>
+        <!-- Portal Header -->
+        <section class="section-header">
+            <div class="container">
+                <h1>Landlord & Caretaker Portal</h1>
+                <p>Post and manage your rental properties on Kenya's trusted housing platform</p>
+            </div>
+        </section>
+
+        <!-- Portal Dashboard -->
+        <section class="landlord-dashboard">
+            <div class="container">
+                <div class="dashboard-tabs">
+                    <button class="tab-btn active" data-tab="post-listing">Post New Listing</button>
+                    <button class="tab-btn" data-tab="manage-listings">Manage Listings</button>
+                    <button class="tab-btn" data-tab="account">Account Settings</button>
+                </div>
+
+                <!-- Post New Listing Form -->
+                <div class="tab-content active" id="post-listing">
+                    <div class="form-container">
+                        <h2>Post a New Property</h2>
+                        <form id="property-form" class="property-form">
+                            <!-- Basic Information -->
+                            <div class="form-section">
+                                <h3>Basic Information</h3>
+                                <div class="form-group">
+                                    <label for="property-title">Property Title*</label>
+                                    <input type="text" id="property-title" name="property-title" placeholder="e.g., Spacious 1-Bedroom Near Kenyatta University" required>
+                                </div>
+                                
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="property-type">Property Type*</label>
+                                        <select id="property-type" name="property-type" required>
+                                            <option value="">Select Type</option>
+                                            <option value="bedsitter">Bedsitter</option>
+                                            <option value="single-room">Single Room</option>
+                                            <option value="1-bedroom">1 Bedroom</option>
+                                            <option value="2-bedroom">2 Bedroom</option>
+                                            <option value="3-bedroom">3 Bedroom</option>
+                                            <option value="hostel">Hostel</option>
+                                            <option value="other">Other</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="monthly-rent">Monthly Rent (KSh)*</label>
+                                        <input type="number" id="monthly-rent" name="monthly-rent" placeholder="e.g., 15000" required>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Location -->
+                            <div class="form-section">
+                                <h3>Location</h3>
+                                <div class="form-group">
+                                    <label for="county">County*</label>
+                                    <select id="county" name="county" required>
+                                        <option value="">Select County</option>
+                                        <option value="nairobi">Nairobi</option>
+                                        <option value="kiambu">Kiambu</option>
+                                        <option value="mombasa">Mombasa</option>
+                                        <option value="nakuru">Nakuru</option>
+                                        <option value="kisumu">Kisumu</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="town">Town/Area*</label>
+                                        <input type="text" id="town" name="town" placeholder="e.g., Westlands" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="near-campus">Near Campus/Institution</label>
+                                        <input type="text" id="near-campus" name="near-campus" placeholder="e.g., University of Nairobi">
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="address">Specific Address*</label>
+                                    <input type="text" id="address" name="address" placeholder="e.g., Thika Road, Exit 8, Mirema Drive" required>
+                                </div>
+                            </div>
+
+                            <!-- Property Details -->
+                            <div class="form-section">
+                                <h3>Property Details</h3>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="bathrooms">Bathrooms</label>
+                                        <select id="bathrooms" name="bathrooms">
+                                            <option value="shared">Shared</option>
+                                            <option value="1">1</option>
+                                            <option value="2">2</option>
+                                            <option value="3+">3+</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="water-availability">Water Availability</label>
+                                        <select id="water-availability" name="water-availability">
+                                            <option value="24/7">24/7</option>
+                                            <option value="scheduled">Scheduled Times</option>
+                                            <option value="irregular">Irregular</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label>Amenities</label>
+                                    <div class="checkbox-group">
+                                        <label><input type="checkbox" name="amenities" value="wifi"> Wi-Fi</label>
+                                        <label><input type="checkbox" name="amenities" value="security"> 24/7 Security</label>
+                                        <label><input type="checkbox" name="amenities" value="parking"> Parking</label>
+                                        <label><input type="checkbox" name="amenities" value="balcony"> Balcony</label>
+                                        <label><input type="checkbox" name="amenities" value="furnished"> Furnished</label>
+                                        <label><input type="checkbox" name="amenities" value="shopping"> Near Shopping</label>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="description">Property Description*</label>
+                                    <textarea id="description" name="description" rows="5" placeholder="Describe your property in detail..." required></textarea>
+                                </div>
+                            </div>
+
+                            <!-- Photos -->
+                            <div class="form-section">
+                                <h3>Property Photos</h3>
+                                <div class="form-group">
+                                    <label for="property-photos">Upload Photos (Max 5)*</label>
+                                    <div class="file-upload">
+                                        <input type="file" id="property-photos" name="property-photos" accept="image/*" multiple>
+                                        <label for="property-photos" class="file-upload-btn">
+                                            <i class="fas fa-cloud-upload-alt"></i> Choose Files
+                                        </label>
+                                    </div>
+                                    <div class="upload-preview" id="upload-preview">
+                                        <!-- Preview images will be displayed here -->
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Contact Information -->
+                            <div class="form-section">
+                                <h3>Contact Information</h3>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="contact-name">Contact Name*</label>
+                                        <input type="text" id="contact-name" name="contact-name" placeholder="Your name" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="contact-role">Your Role*</label>
+                                        <select id="contact-role" name="contact-role" required>
+                                            <option value="">Select Role</option>
+                                            <option value="landlord">Landlord</option>
+                                            <option value="caretaker">Caretaker</option>
+                                            <option value="agent">Agent</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="phone">Phone Number*</label>
+                                        <input type="tel" id="phone" name="phone" placeholder="e.g., 0712345678" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="whatsapp">WhatsApp Number</label>
+                                        <input type="tel" id="whatsapp" name="whatsapp" placeholder="e.g., 0712345678">
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="email">Email Address*</label>
+                                    <input type="email" id="email" name="email" placeholder="Your email address" required>
+                                </div>
+                            </div>
+
+                            <!-- Terms and Submit -->
+                            <div class="form-section">
+                                <div class="form-group terms-group">
+                                    <label>
+                                        <input type="checkbox" name="terms" required>
+                        I agree to HouseLink Kenya's <a class="link-innovative" href="terms.html" target="_blank" rel="noopener noreferrer" aria-label="View Terms of Service"><i class="fas fa-file-contract"></i>Terms of Service</a> and <a class="link-innovative" href="privacy.html"><i class="fas fa-shield-alt"></i>Privacy Policy</a>
+                                    </label>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <button type="submit" class="btn btn-primary btn-large">Submit Listing</button>
+                                    <button type="button" class="btn btn-outline btn-large">Save as Draft</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Manage Listings Tab -->
+                <div class="tab-content" id="manage-listings">
+                    <div class="manage-listings-container">
+                        <h2>Your Property Listings</h2>
+                        <div class="listing-status-filter">
+                            <button class="status-btn active" data-status="all">All (3)</button>
+                            <button class="status-btn" data-status="active">Active (2)</button>
+                            <button class="status-btn" data-status="pending">Pending Review (0)</button>
+                            <button class="status-btn" data-status="occupied">Occupied (1)</button>
+                        </div>
+                        
+                        <div class="landlord-listings">
+                            <!-- Sample Listing 1 -->
+                            <div class="landlord-listing-card">
+                                <div class="listing-image">
+                                    <img src="https://via.placeholder.com/150" alt="Property Image">
+                                </div>
+                                <div class="listing-details">
+                                    <h3>Modern Bedsitter near KU</h3>
+                                    <p class="listing-location"><i class="fas fa-map-marker-alt"></i> Kahawa Sukari, Nairobi</p>
+                                    <p class="listing-price">KSh 8,500/month</p>
+                                    <div class="listing-status active">Active</div>
+                                </div>
+                                <div class="listing-actions">
+                                    <button class="btn btn-sm btn-outline"><i class="fas fa-edit"></i> Edit</button>
+                                    <button class="btn btn-sm btn-outline status-toggle"><i class="fas fa-check-circle"></i> Mark Occupied</button>
+                                    <button class="btn btn-sm btn-danger"><i class="fas fa-trash"></i> Delete</button>
+                                </div>
+                            </div>
+                            
+                            <!-- Sample Listing 2 -->
+                            <div class="landlord-listing-card">
+                                <div class="listing-image">
+                                    <img src="https://via.placeholder.com/150" alt="Property Image">
+                                </div>
+                                <div class="listing-details">
+                                    <h3>Spacious 1-Bedroom Apartment</h3>
+                                    <p class="listing-location"><i class="fas fa-map-marker-alt"></i> Westlands, Nairobi</p>
+                                    <p class="listing-price">KSh 25,000/month</p>
+                                    <div class="listing-status active">Active</div>
+                                </div>
+                                <div class="listing-actions">
+                                    <button class="btn btn-sm btn-outline"><i class="fas fa-edit"></i> Edit</button>
+                                    <button class="btn btn-sm btn-outline status-toggle"><i class="fas fa-check-circle"></i> Mark Occupied</button>
+                                    <button class="btn btn-sm btn-danger"><i class="fas fa-trash"></i> Delete</button>
+                                </div>
+                            </div>
+                            
+                            <!-- Sample Listing 3 -->
+                            <div class="landlord-listing-card">
+                                <div class="listing-image">
+                                    <img src="https://via.placeholder.com/150" alt="Property Image">
+                                </div>
+                                <div class="listing-details">
+                                    <h3>2-Bedroom House with Garden</h3>
+                                    <p class="listing-location"><i class="fas fa-map-marker-alt"></i> Kilimani, Nairobi</p>
+                                    <p class="listing-price">KSh 45,000/month</p>
+                                    <div class="listing-status occupied">Occupied</div>
+                                </div>
+                                <div class="listing-actions">
+                                    <button class="btn btn-sm btn-outline"><i class="fas fa-edit"></i> Edit</button>
+                                    <button class="btn btn-sm btn-outline status-toggle"><i class="fas fa-check-circle"></i> Mark Vacant</button>
+                                    <button class="btn btn-sm btn-danger"><i class="fas fa-trash"></i> Delete</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Account Settings Tab -->
+                <div class="tab-content" id="account">
+                    <div class="account-settings-container">
+                        <h2>Account Settings</h2>
+                        <form id="account-form" class="account-form">
+                            <div class="form-section">
+                                <h3>Personal Information</h3>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="full-name">Full Name</label>
+                                        <input type="text" id="full-name" name="full-name" value="John Kamau">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="account-email">Email</label>
+                                        <input type="email" id="account-email" name="account-email" value="john.kamau@example.com">
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="account-phone">Phone</label>
+                                        <input type="tel" id="account-phone" name="account-phone" value="0712345678">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="account-type">Account Type</label>
+                                        <select id="account-type" name="account-type">
+                                            <option value="landlord" selected>Landlord</option>
+                                            <option value="caretaker">Caretaker</option>
+                                            <option value="agent">Agent</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-section">
+                                <h3>Change Password</h3>
+                                <div class="form-group">
+                                    <label for="current-password">Current Password</label>
+                                    <input type="password" id="current-password" name="current-password">
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="new-password">New Password</label>
+                                        <input type="password" id="new-password" name="new-password">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="confirm-password">Confirm New Password</label>
+                                        <input type="password" id="confirm-password" name="confirm-password">
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-section">
+                                <h3>Notification Settings</h3>
+                                <div class="form-group">
+                                    <label>Email Notifications</label>
+                                    <div class="checkbox-group">
+                                        <label><input type="checkbox" name="notifications" value="inquiries" checked> Property Inquiries</label>
+                                        <label><input type="checkbox" name="notifications" value="updates" checked> HouseLink Updates</label>
+                                        <label><input type="checkbox" name="notifications" value="tips"> Landlord Tips & News</label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <button type="submit" class="btn btn-primary">Save Changes</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html">HouseLink<span>Kenya</span></a>
+                    <p>Smart House Hunting for Students and Professionals</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-links-column">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="listings.html">Browse Listings</a></li>
+                            <li><a href="landlord-portal.html">Post a Vacancy</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-column">
+                        <h3>Popular Locations</h3>
+                        <ul>
+                            <li><a href="#">Nairobi</a></li>
+                            <li><a href="#">Mombasa</a></li>
+                            <li><a href="#">Kisumu</a></li>
+                            <li><a href="#">Nakuru</a></li>
+                            <li><a href="#">Eldoret</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-column">
+                        <h3>Legal</h3>
+                        <ul>
+                            <li><a class="link-innovative" href="terms.html" target="_blank" rel="noopener noreferrer" aria-label="View Terms of Service"><i class="fas fa-file-contract"></i>Terms of Service</a></li>
+                            <li><a class="link-innovative" href="privacy.html"><i class="fas fa-shield-alt"></i>Privacy Policy</a></li>
+                            <li><a class="link-innovative" href="cookies.html"><i class="fas fa-cookie-bite"></i>Cookie Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <h3>Connect With Us</h3>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 HouseLink Kenya - All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <!-- JavaScript -->
+    <script>
+        // Toggle mobile navigation
+        const navToggle = document.getElementById('navToggle');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        navToggle.addEventListener('click', () => {
+            navToggle.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Tab functionality
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const tabContents = document.querySelectorAll('.tab-content');
+
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons and contents
+                tabBtns.forEach(b => b.classList.remove('active'));
+                tabContents.forEach(c => c.classList.remove('active'));
+                
+                // Add active class to clicked button and corresponding content
+                btn.classList.add('active');
+                const tabId = btn.getAttribute('data-tab');
+                document.getElementById(tabId).classList.add('active');
+            });
+        });
+
+    // --- Property Photo Upload Preview Logic ---
+function setupPhotoPreview() {
+    const fileInput = document.getElementById('property-photos');
+    const previewContainer = document.getElementById('upload-preview');
+    const MAX_FILES = 5;
+
+    if (!fileInput || !previewContainer) return;
+
+    fileInput.addEventListener('change', (event) => {
+        // Clear previous previews
+        previewContainer.innerHTML = ''; 
+
+        const files = event.target.files;
+        const filesArray = Array.from(files);
+        
+        // 1. Check file limit
+        if (filesArray.length > MAX_FILES) {
+            alert(`You can only upload a maximum of ${MAX_FILES} photos.`);
+            
+            // Limit files selected to the maximum allowed
+            const limitedFiles = filesArray.slice(0, MAX_FILES);
+            
+            // To properly update the files input (which is tricky for security), 
+            // we often just clear the excess and alert the user. 
+            // A more robust solution involves complex data transfer objects, but for now, we just proceed with the max.
+            
+            // Since we can't easily modify event.target.files, we use the limited array for preview:
+            processFiles(limitedFiles); 
+
+            // Note: If you need to enforce MAX_FILES strictly on form submission, 
+            // you should perform another check on the final `new FormData(form)` object.
+        } else {
+            processFiles(filesArray);
+        }
+    });
+
+    // Helper function to process and display files
+    function processFiles(filesToProcess) {
+        filesToProcess.forEach(file => {
+            if (file.type.startsWith('image/')) {
+                const reader = new FileReader();
+
+                reader.onload = (e) => {
+                    const img = document.createElement('img');
+                    img.src = e.target.result;
+                    img.alt = `Preview of ${file.name}`;
+                    
+                    // Optional: Add a small delete button to the preview
+                    const previewWrapper = document.createElement('div');
+                    previewWrapper.classList.add('preview-item');
+                    previewWrapper.appendChild(img);
+
+                    previewContainer.appendChild(previewWrapper);
+                };
+
+                reader.readAsDataURL(file);
+            }
+        });
+    }
+}
+
+
+// Wait for the entire page content to load before running setup function
+    // Wait for the entire page content to load before running setup functions
+    document.addEventListener('DOMContentLoaded', () => {
+        // --- 1. Mobile Navigation Toggle (Existing) ---
+        const navToggle = document.getElementById('navToggle');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        if (navToggle && navMenu) {
+            navToggle.addEventListener('click', () => {
+                navToggle.classList.toggle('active');
+                navMenu.classList.toggle('active');
+            });
+        }
+
+        // --- 2. Dashboard Tab Functionality (Existing) ---
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const tabContents = document.querySelectorAll('.tab-content');
+
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                tabBtns.forEach(b => b.classList.remove('active'));
+                tabContents.forEach(c => c.classList.remove('active'));
+                
+                btn.classList.add('active');
+                const tabId = btn.getAttribute('data-tab');
+                document.getElementById(tabId).classList.add('active');
+            });
+        });
+
+        // --- 3. Property Photo Upload Preview Logic (New) ---
+        setupPhotoPreview(); 
+
+        // --- 4. Manage Listings Functionality (NEW) ---
+        setupManageListings();
+
+        //--- 5. Account Settings Functionality (New Call) ---
+        setupAccountSettings();
+    });
+    
+    // --- FUNCTION DEFINITIONS ---
+
+    function setupPhotoPreview() {
+        const fileInput = document.getElementById('property-photos');
+        const previewContainer = document.getElementById('upload-preview');
+        const MAX_FILES = 5;
+
+        if (!fileInput || !previewContainer) return;
+
+        fileInput.addEventListener('change', (event) => {
+            previewContainer.innerHTML = ''; 
+            const files = Array.from(event.target.files);
+            
+            let filesToProcess = files;
+
+            if (files.length > MAX_FILES) {
+                alert(`You can only upload a maximum of ${MAX_FILES} photos. Only the first ${MAX_FILES} will be previewed.`);
+                filesToProcess = files.slice(0, MAX_FILES);
+            }
+
+            filesToProcess.forEach(file => {
+                if (file.type.startsWith('image/')) {
+                    const reader = new FileReader();
+
+                    reader.onload = (e) => {
+                        const img = document.createElement('img');
+                        img.src = e.target.result;
+                        img.alt = `Preview of ${file.name}`;
+                        
+                        const previewWrapper = document.createElement('div');
+                        previewWrapper.classList.add('preview-item');
+                        previewWrapper.appendChild(img);
+
+                        previewContainer.appendChild(previewWrapper);
+                    };
+
+                    reader.readAsDataURL(file);
+                }
+            });
+        });
+    }
+
+    function setupManageListings() {
+        const listingCards = document.querySelectorAll('.landlord-listing-card');
+        const statusFilterBtns = document.querySelectorAll('.listing-status-filter .status-btn');
+        
+        // --- 4a. Status Filtering Logic (Simulated) ---
+        statusFilterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const status = btn.getAttribute('data-status');
+                
+                // Toggle active class on buttons
+                statusFilterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                // Simulated Filtering: Hide/Show cards based on status
+                listingCards.forEach(card => {
+                    const currentStatusElement = card.querySelector('.listing-status');
+                    if (currentStatusElement) {
+                        const currentStatus = currentStatusElement.classList[1]; // Get the status class (active, occupied, etc.)
+                        
+                        if (status === 'all' || currentStatus === status) {
+                            card.style.display = 'flex'; // Show card (using flex display from CSS)
+                        } else {
+                            card.style.display = 'none'; // Hide card
+                        }
+                    } else if (status === 'all') {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+                
+                console.log(`Simulating filter for: ${status}`);
+            });
+        });
+
+
+        // --- 4b. Action Button Logic (Edit, Delete, Status Toggle) ---
+        listingCards.forEach(card => {
+            const editBtn = card.querySelector('.fa-edit').closest('button');
+            const deleteBtn = card.querySelector('.fa-trash').closest('button');
+            const statusToggleBtn = card.querySelector('.status-toggle');
+            
+            // Edit Button
+            editBtn.addEventListener('click', () => {
+                const title = card.querySelector('h3').textContent;
+                alert(`Redirecting to edit page for listing: "${title}"`);
+                // In a real application, you would navigate to a detailed edit form.
+            });
+            
+            // Delete Button
+            deleteBtn.addEventListener('click', () => {
+                const title = card.querySelector('h3').textContent;
+                if (confirm(`Are you sure you want to PERMANENTLY delete the listing: "${title}"? This cannot be undone.`)) {
+                    // Simulate deletion (remove from DOM)
+                    card.remove();
+                    alert(`Listing "${title}" deleted.`);
+                    // In a real application, you would make an API call here.
+                }
+            });
+
+            // Status Toggle Button
+            statusToggleBtn.addEventListener('click', () => {
+                const title = card.querySelector('h3').textContent;
+                const statusElement = card.querySelector('.listing-status');
+                
+                if (statusElement) {
+                    const currentStatus = statusElement.textContent.toLowerCase().trim();
+                    let newStatus = '';
+                    let newLabel = '';
+                    let newIcon = '';
+                    
+                    if (currentStatus === 'active') {
+                        newStatus = 'occupied';
+                        newLabel = 'Occupied';
+                        newIcon = 'Mark Vacant';
+                    } else if (currentStatus === 'occupied') {
+                        newStatus = 'active';
+                        newLabel = 'Active';
+                        newIcon = 'Mark Occupied';
+                    }
+                    
+                    // Simulate UI Update
+                    statusElement.textContent = newLabel;
+                    statusElement.className = `listing-status ${newStatus}`;
+                    
+                    statusToggleBtn.innerHTML = `<i class="fas fa-check-circle"></i> ${newIcon}`;
+
+                    alert(`Listing "${title}" marked as ${newLabel}!`);
+                    // In a real application, you would update the database here.
+                }
+            });
+        });
+    }
+
+    // --- 5. ACCOUNT SETTINGS FUNCTIONALITY (NEWLY ADDED) ---
+        // ===================================
+        function setupAccountSettings() {
+            const accountForm = document.getElementById('account-form');
+            
+            if (!accountForm) return;
+
+            accountForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const fullNameInput = document.getElementById('full-name');
+                const newPasswordInput = document.getElementById('new-password');
+                const confirmPasswordInput = document.getElementById('confirm-password');
+                
+                let message = '';
+                let changesMade = false;
+
+                // Check for Password Change
+                if (newPasswordInput.value || confirmPasswordInput.value) {
+                    if (newPasswordInput.value !== confirmPasswordInput.value) {
+                        alert('Error: New Password and Confirm New Password fields do not match.');
+                        newPasswordInput.focus();
+                        return; 
+                    }
+                    if (newPasswordInput.value.length > 0 && newPasswordInput.value.length < 8) {
+                        alert('Error: New password must be at least 8 characters long.');
+                        newPasswordInput.focus();
+                        return;
+                    }
+                    message += 'Password has been successfully updated. \n';
+                    changesMade = true;
+                }
+                
+                // Check for Profile Changes (Simulated check)
+                if (fullNameInput.value !== 'John Kamau' || changesMade === false) { 
+                    message += 'Personal information and preferences updated. \n';
+                    changesMade = true;
+                }
+
+                if (changesMade) {
+                    alert(`Settings Saved Successfully! \n\n${message}`);
+                    
+                    // Clear password fields after success
+                    document.getElementById('current-password').value = '';
+                    newPasswordInput.value = '';
+                    confirmPasswordInput.value = '';
+                } else {
+                     alert('No changes detected in your account settings.');
+                }
+            });
+        }
+    
+
+</script>
+</body>
+</html>

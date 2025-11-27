@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - HouseLink Kenya</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html" aria-label="HouseLink Kenya home">
+                        <img src="images/HOUSELink-bg.png" alt="HouseLink Kenya logo">
+                        <span class="logo-text">HouseLink <span>Kenya</span></span>
+                    </a>
+                </div>
+                <nav class="nav-menu" aria-label="Primary">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="listings.html">Browse Listings</a></li>
+                        <li><a href="landlord-portal.html">Post a Vacancy</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="login.html" class="btn btn-outline active">Login</a></li>
+                        <li><a href="signup.html" class="btn btn-primary">Sign Up</a></li>
+                    </ul>
+                </nav>
+                <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Login Main Content -->
+    <main>
+        <section class="auth-section">
+            <div class="container">
+                <div class="auth-container">
+                    <div class="auth-content">
+                        <div class="auth-header">
+                            <h1>Welcome Back</h1>
+                            <p>Log in to access your saved listings and get personalized house recommendations</p>
+                        </div>
+                        
+                        <div class="auth-tabs">
+                            <button class="auth-tab active" data-tab="login">Login</button>
+                            <button class="auth-tab" data-tab="signup" onclick="window.location.href='signup.html'">Sign Up</button>
+                        </div>
+                        
+                        <div class="auth-form-container">
+                            <form id="login-form" class="auth-form">
+                                <div class="form-group">
+                                    <label for="email">Email or Phone Number</label>
+                                    <div class="input-with-icon">
+                                        <i class="fas fa-user"></i>
+                                        <input type="text" id="email" name="email" placeholder="Enter your email or phone number" required>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="password">Password</label>
+                                    <div class="input-with-icon">
+                                        <i class="fas fa-lock"></i>
+                                        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                                        <button type="button" class="password-toggle" aria-label="Toggle password visibility">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-options">
+                                    <label class="remember-me">
+                                        <input type="checkbox" name="remember">
+                                        <span>Remember me</span>
+                                    </label>
+                                    <a href="reset-password.html" class="forgot-password">Forgot Password?</a>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <button type="submit" class="btn btn-primary btn-block">Login</button>
+                                </div>
+                                
+                                <div class="auth-divider">
+                                    <span>or continue with</span>
+                                </div>
+                                
+                                <div class="social-auth">
+                                    <button type="button" class="social-auth-btn google">
+    <i class="fab fa-google"></i>
+    <span>Google</span>
+</button>
+<button type="button" class="social-auth-btn facebook">
+    <i class="fab fa-facebook-f"></i>
+    <span>Facebook</span>
+</button>
+                                </div>
+                                
+                                <div class="auth-footer">
+                                    <p>Don't have an account? <a href="signup.html">Sign Up</a></p>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                    
+                    <div class="auth-image">
+                        <div class="auth-image-content">
+                            <h2>Find Your Perfect Home</h2>
+                            <ul class="auth-benefits">
+                                <li><i class="fas fa-check-circle"></i> Save your favorite listings</li>
+                                <li><i class="fas fa-check-circle"></i> Get notified about new properties</li>
+                                <li><i class="fas fa-check-circle"></i> Connect directly with verified landlords</li>
+                                <li><i class="fas fa-check-circle"></i> Access exclusive student discounts</li>
+                            </ul>
+                            <div class="auth-testimonial">
+                                <p>"HouseLink Kenya helped me find an affordable bedsitter near campus within a day!"</p>
+                                <div class="testimonial-author">
+                                    <span>Faith Wanjiku</span>
+                                    <span>Student, Kenyatta University</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html">HouseLink<span>Kenya</span></a>
+                    <p>Smart House Hunting for Students and Professionals</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-links-column">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="listings.html">Browse Listings</a></li>
+                            <li><a href="landlord-portal.html">Post a Vacancy</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-column">
+                        <h3>Popular Locations</h3>
+                        <ul>
+                            <li><a href="#">Nairobi</a></li>
+                            <li><a href="#">Mombasa</a></li>
+                            <li><a href="#">Kisumu</a></li>
+                            <li><a href="#">Nakuru</a></li>
+                            <li><a href="#">Eldoret</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-column">
+                        <h3>Legal</h3>
+                        <ul>
+                            <li><a class="link-innovative" href="terms.html" target="_blank" rel="noopener noreferrer" aria-label="View Terms of Service"><i class="fas fa-file-contract"></i>Terms of Service</a></li>
+                            <li><a class="link-innovative" href="privacy.html"><i class="fas fa-shield-alt"></i>Privacy Policy</a></li>
+                            <li><a class="link-innovative" href="cookies.html"><i class="fas fa-cookie-bite"></i>Cookie Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <h3>Connect With Us</h3>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 HouseLink Kenya - All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="login-signup.js"></script>
+</body>
+</html>

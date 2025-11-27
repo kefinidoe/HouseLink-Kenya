@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - HouseLink Kenya</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html" aria-label="HouseLink Kenya home">
+                        <img src="images/HOUSELink-bg.png" alt="HouseLink Kenya logo">
+                        <span class="logo-text">HouseLink <span>Kenya</span></span>
+                    </a>
+                </div>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="listings.html">Browse Listings</a></li>
+                        <li><a href="landlord-portal.html">Post a Vacancy</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="login.html" class="btn btn-outline">Login</a></li>
+                        <li><a href="signup.html" class="btn btn-primary active">Sign Up</a></li>
+                    </ul>
+                </nav>
+                <button id="navToggle" class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Signup Main Content -->
+    <main>
+        <section class="auth-section">
+            <div class="container">
+                <div class="auth-container">
+                    <div class="auth-content">
+                        <div class="auth-header">
+                            <h1>Create Your Account</h1>
+                            <p>Join HouseLink Kenya to find your perfect rental or list your property</p>
+                        </div>
+                        
+                        <div class="auth-tabs">
+                            <button class="auth-tab" data-tab="login" onclick="window.location.href='login.html'">Login</button>
+                            <button class="auth-tab active" data-tab="signup">Sign Up</button>
+                        </div>
+                        
+                        <div class="auth-form-container">
+                            <form id="signup-form" class="auth-form">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="first-name">First Name</label>
+                                        <input type="text" id="first-name" name="first-name" placeholder="Enter your first name" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="last-name">Last Name</label>
+                                        <input type="text" id="last-name" name="last-name" placeholder="Enter your last name" required>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <div class="input-with-icon">
+                                        <i class="fas fa-envelope"></i>
+                                        <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="phone">Phone Number</label>
+                                    <div class="input-with-icon">
+                                        <i class="fas fa-phone"></i>
+                                        <input type="tel" id="phone" name="phone" placeholder="e.g., 0712345678" required>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="password">Password</label>
+                                    <div class="input-with-icon">
+                                        <i class="fas fa-lock"></i>
+                                        <input type="password" id="password" name="password" placeholder="Create a password" required>
+                                        <button type="button" class="password-toggle" aria-label="Toggle password visibility">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </div>
+                                    <div class="password-strength">
+                                        <span class="strength-label">Password strength:</span>
+                                        <div class="strength-meter">
+                                            <div class="strength-segment"></div>
+                                            <div class="strength-segment"></div>
+                                            <div class="strength-segment"></div>
+                                            <div class="strength-segment"></div>
+                                        </div>
+                                        <span class="strength-text">Weak</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="account-type">I am a:</label>
+                                    <select id="account-type" name="account-type" required>
+                                        <option value="">Select account type</option>
+                                        <option value="student">Student</option>
+                                        <option value="professional">Professional</option>
+                                        <option value="landlord">Landlord/Property Owner</option>
+                                        <option value="caretaker">Caretaker/Agent</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group terms-group">
+                                    <label>
+                                        <input type="checkbox" name="terms" required>
+                        I agree to HouseLink Kenya's <a class="link-innovative" href="terms.html" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-contract"></i>Terms of Service</a>
+                                    </label>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <button type="submit" class="btn btn-primary btn-block">Create Account</button>
+                                </div>
+                                
+                                <div class="auth-divider">
+                                    <span>or sign up with</span>
+                                </div>
+                                
+                                <div class="social-auth">
+                                    <button type="button" class="social-auth-btn google">
+                                        <img src="https://png.pngtree.com/png-vector/20230817/ourmid/pngtree-google-internet-icon-vector-png-image_9183287.png" alt="Google logo">
+                                        <span>Google</span>
+                                    </button>
+                                    <button type="button" class="social-auth-btn facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                        <span>Facebook</span>
+                                    </button>
+                                </div>
+                                
+                                <div class="auth-footer">
+                                    <p>Already have an account? <a href="login.html">Login</a></p>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                    
+                    <div class="auth-image">
+                        <div class="auth-image-content">
+                            <h2>Join Our Community</h2>
+                            <ul class="auth-benefits">
+                                <li><i class="fas fa-check-circle"></i> Access verified rental listings</li>
+                                <li><i class="fas fa-check-circle"></i> Connect with trusted landlords</li>
+                                <li><i class="fas fa-check-circle"></i> Get personalized recommendations</li>
+                                <li><i class="fas fa-check-circle"></i> Save time finding your ideal home</li>
+                            </ul>
+                            <div class="auth-testimonial">
+                                <p>"As a landlord, HouseLink Kenya has helped me find reliable tenants quickly!"</p>
+                                <div class="testimonial-author">
+                                    <span>James Omondi</span>
+                                    <span>Property Owner, Nairobi</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html">HouseLink<span>Kenya</span></a>
+                    <p>Smart House Hunting for Students and Professionals</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-links-column">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="listings.html">Browse Listings</a></li>
+                            <li><a href="landlord-portal.html">Post a Vacancy</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-column">
+                        <h3>Popular Locations</h3>
+                        <ul>
+                            <li><a href="#">Nairobi</a></li>
+                            <li><a href="#">Mombasa</a></li>
+                            <li><a href="#">Kisumu</a></li>
+                            <li><a href="#">Nakuru</a></li>
+                            <li><a href="#">Eldoret</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-column">
+                        <h3>Legal</h3>
+                        <ul>
+                            <li><a class="link-innovative" href="terms.html" target="_blank" rel="noopener noreferrer" aria-label="View Terms of Service"><i class="fas fa-file-contract"></i>Terms of Service</a></li>
+                            <li><a class="link-innovative" href="privacy.html"><i class="fas fa-shield-alt"></i>Privacy Policy</a></li>
+                            <li><a class="link-innovative" href="cookies.html"><i class="fas fa-cookie-bite"></i>Cookie Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <h3>Connect With Us</h3>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 HouseLink Kenya - All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+     <script src="login-signup.js"></script>
+</body>
+</html>

@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HouseLink Kenya - Smart House Hunting for Students and Professionals</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html" aria-label="HouseLink Kenya home">
+                        <img src="images/HOUSELink-bg.png" alt="HouseLink Kenya logo">
+                        <span class="logo-text">HouseLink <span>Kenya</span></span>
+                    </a>
+                </div>
+                <div class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li><a href="listings.html">Browse Listings</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="landlord-portal.html" class="btn btn-outline">Post a Vacancy</a></li>
+                        <li><a href="login.html" class="btn btn-primary">Login / Sign Up</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Find verified houses near your campus or workplace</h1>
+                <p>Smart House Hunting for Students and Professionals</p>
+                
+                <div class="search-container">
+                    <form action="listings.html" method="get">
+                        <div class="search-box">
+                            <input type="text" placeholder="Enter location, campus or town..." name="location">
+                            <select name="house-type">
+                                <option value="">House Type</option>
+                                <option value="bedsitter">Bedsitter</option>
+                                <option value="single-room">Single Room</option>
+                                <option value="1-bedroom">1 Bedroom</option>
+                                <option value="2-bedroom">2 Bedroom</option>
+                                <option value="3-bedroom">3 Bedroom</option>
+                            </select>
+                            <select name="price-range">
+                                <option value="">Price Range</option>
+                                <option value="0-5000">Ksh 0 - 5,000</option>
+                                <option value="5000-10000">Ksh 5,000 - 10,000</option>
+                                <option value="10000-20000">Ksh 10,000 - 20,000</option>
+                                <option value="20000-30000">Ksh 20,000 - 30,000</option>
+                                <option value="30000+">Ksh 30,000+</option>
+                            </select>
+                            <button type="submit" class="btn btn-primary">Search</button>
+                        </div>
+                    </form>
+                </div>
+                
+                <div class="hero-buttons">
+                    <a href="listings.html" class="btn btn-primary">Find a House</a>
+                    <a href="landlord-portal.html" class="btn btn-secondary">Post a Vacancy</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Listings Section -->
+    <section class="featured-listings">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Listings</h2>
+                <p>Discover verified houses across Kenya</p>
+            </div>
+            
+            <div class="listings-grid">
+                <!-- Listing 1 -->
+                <div class="listing-card">
+                    <div class="listing-badge verified">Verified</div>
+                    <div class="listing-img">
+                        <img src="https://i.pinimg.com/736x/ef/2d/4c/ef2d4c84b3c337aebe8e0652d8cb5175.jpg" alt="Bedsitter in Kahawa Wendani">
+                    </div>
+                    <div class="listing-content">
+                        <h3>Modern Bedsitter</h3>
+                        <div class="listing-price">Ksh 8,500/month</div>
+                        <div class="listing-location">
+                            <i class="fas fa-map-marker-alt"></i> Kahawa Wendani, Near KU
+                        </div>
+                        <div class="listing-features">
+                            <span><i class="fas fa-bolt"></i> Electricity</span>
+                            <span><i class="fas fa-water"></i> Water</span>
+                            <span><i class="fas fa-wifi"></i> WiFi</span>
+                        </div>
+                        <div class="listing-buttons">
+                            <a href="#" class="btn btn-sm btn-outline">View Details</a>
+                            <a href="#" class="btn btn-sm btn-primary">Contact Caretaker</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Listing 2 -->
+                <div class="listing-card">
+                    <div class="listing-badge verified">Verified</div>
+                    <div class="listing-img">
+                        <img src="https://i.pinimg.com/1200x/ae/f1/5b/aef15b0f958d6c4480f0bc2d493496f7.jpg" alt="1 Bedroom in Westlands">
+                    </div>
+                    <div class="listing-content">
+                        <h3>Spacious 1 Bedroom</h3>
+                        <div class="listing-price">Ksh 25,000/month</div>
+                        <div class="listing-location">
+                            <i class="fas fa-map-marker-alt"></i> Westlands, Nairobi
+                        </div>
+                        <div class="listing-features">
+                            <span><i class="fas fa-bolt"></i> Electricity</span>
+                            <span><i class="fas fa-water"></i> Water</span>
+                            <span><i class="fas fa-wifi"></i> WiFi</span>
+                            <span><i class="fas fa-car"></i> Parking</span>
+                        </div>
+                        <div class="listing-buttons">
+                            <a href="#" class="btn btn-sm btn-outline">View Details</a>
+                            <a href="#" class="btn btn-sm btn-primary">Contact Caretaker</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Listing 3 -->
+                <div class="listing-card">
+                    <div class="listing-badge verified">Verified</div>
+                    <div class="listing-img">
+                        <img src="https://i.pinimg.com/1200x/5c/08/d4/5c08d4696c8129519a33ec40f92e492b.jpg" alt="Single Room in Juja">
+                    </div>
+                    <div class="listing-content">
+                        <h3>Cozy Single Room</h3>
+                        <div class="listing-price">Ksh 5,000/month</div>
+                        <div class="listing-location">
+                            <i class="fas fa-map-marker-alt"></i> Juja, Near JKUAT
+                        </div>
+                        <div class="listing-features">
+                            <span><i class="fas fa-bolt"></i> Electricity</span>
+                            <span><i class="fas fa-water"></i> Water</span>
+                        </div>
+                        <div class="listing-buttons">
+                            <a href="#" class="btn btn-sm btn-outline">View Details</a>
+                            <a href="#" class="btn btn-sm btn-primary">Contact Caretaker</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Listing 4 -->
+                <div class="listing-card">
+                    <div class="listing-badge verified">Verified</div>
+                    <div class="listing-img">
+                        <img src="https://i.pinimg.com/1200x/ba/fd/4d/bafd4d2d168db57650c0f07ab0d9a771.jpg" alt="2 Bedroom in Kilimani">
+                    </div>
+                    <div class="listing-content">
+                        <h3>Luxury 2 Bedroom</h3>
+                        <div class="listing-price">Ksh 45,000/month</div>
+                        <div class="listing-location">
+                            <i class="fas fa-map-marker-alt"></i> Kilimani, Nairobi
+                        </div>
+                        <div class="listing-features">
+                            <span><i class="fas fa-bolt"></i> Electricity</span>
+                            <span><i class="fas fa-water"></i> Water</span>
+                            <span><i class="fas fa-wifi"></i> WiFi</span>
+                            <span><i class="fas fa-car"></i> Parking</span>
+                            <span><i class="fas fa-swimming-pool"></i> Pool</span>
+                        </div>
+                        <div class="listing-buttons">
+                            <a href="#" class="btn btn-sm btn-outline">View Details</a>
+                            <a href="#" class="btn btn-sm btn-primary">Contact Caretaker</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="view-all-container">
+                <a href="listings.html" class="btn btn-outline">View All Listings</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2>How It Works</h2>
+                <p>Finding your perfect home is easy with HouseLink Kenya</p>
+            </div>
+            
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Search</h3>
+                    <p>Browse verified listings by location, price, and house type to find your perfect match.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Connect</h3>
+                    <p>Contact verified landlords or caretakers directly through our platform.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Move In</h3>
+                    <p>Schedule a viewing, sign your agreement, and move into your new home.</p>
+                </div>
+            </div>
+            
+            <div class="cta-container">
+                <a href="how-it-works.html" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+   <section class="testimonials">
+    <div class="container">
+        <div class="section-header">
+            <h2>What Our Users Say</h2>
+            <p>Join thousands of satisfied students and professionals</p>
+        </div>
+        
+        <div class="testimonials-slider">
+            <div class="testimonial">
+                <div class="testimonial-content">
+                    <p>"I found my bedsitter near KU in just one day! The verified badge gave me confidence that I wasn't being scammed."</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="images/wambui.jpg" alt="Portrait of Jane Wambui, HouseLink Kenya user" width="60" height="60" loading="lazy" decoding="async">
+                    <div>
+                        <h4>Jane Wambui</h4>
+                        <p>Student, Kenyatta University</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial">
+                <div class="testimonial-content">
+                    <p>"As a landlord, I've been able to find reliable tenants quickly. The platform is easy to use and has increased my occupancy rate."</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="images/john.jpg" alt="Portrait of John Kamau, landlord in Nairobi" width="60" height="60" loading="lazy" decoding="async"> 
+                    <div>
+                        <h4>John Kamau</h4>
+                        <p>Landlord, Nairobi</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial">
+                <div class="testimonial-content">
+                    <p>"Moving to Mombasa for work was stressful, but HouseLink Kenya made finding accommodation near my workplace so simple!"</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="images/woman.jpg" alt="Portrait of Sarah Odhiambo, professional in Mombasa" width="60" height="60" loading="lazy" decoding="async">
+                    <div>
+                        <h4>Sarah Odhiambo</h4>
+                        <p>Professional, Mombasa</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Structured Data: Review by Jane Wambui for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Review",
+      "itemReviewed": {
+        "@type": "Organization",
+        "name": "HouseLink Kenya"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Jane Wambui"
+      },
+      "reviewBody": "I found my bedsitter near KU in just one day! The verified badge gave me confidence that I wasn't being scammed.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5"
+      }
+    }
+    </script>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>HouseLink<span>Kenya</span></h2>
+                    <p>Making house hunting simple, transparent, and scam-free for all Kenyans.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-links-column">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="listings.html">Browse Listings</a></li>
+                            <li><a href="how-it-works.html">How It Works</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-links-column">
+                        <h3>For Landlords</h3>
+                        <ul>
+                            <li><a href="landlord-portal.html">Post a Vacancy</a></li>
+                            <li><a href="#">Manage Listings</a></li>
+                            <li><a href="#">Landlord Guide</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-links-column">
+                        <h3>For Tenants</h3>
+                        <ul>
+                            <li><a href="listings.html">Find a House</a></li>
+                            <li><a href="#">Saved Listings</a></li>
+                            <li><a href="#">Tenant Guide</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-links-column">
+                        <h3>Connect With Us</h3>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                        <p>Email: info@houselinkkenya.co.ke</p>
+                        <p>Phone: +254 700 123 456</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-links">
+                    <a href="#">Terms of Use</a>
+                        <a class="link-innovative" href="privacy.html"><i class="fas fa-shield-alt"></i>Privacy Policy</a>
+                </div>
+                <p>&copy; 2025 HouseLink Kenya - All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    
+</body>
+</html>

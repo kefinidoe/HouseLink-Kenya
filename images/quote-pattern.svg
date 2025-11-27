@@ -1,0 +1,9 @@
+<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="quotes" width="100" height="100" patternUnits="userSpaceOnUse">
+      <text x="10" y="30" font-family="Georgia, serif" font-size="40" fill="#000000" opacity="0.1">"</text>
+      <text x="60" y="80" font-family="Georgia, serif" font-size="40" fill="#000000" opacity="0.1">"</text>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#quotes)"/>
+</svg>
